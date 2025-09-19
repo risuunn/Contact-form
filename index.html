@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/styles.css">
+ <title>Document</title>
+</head>
+<body>
+
+<div class="main-div">
+ <div class="form-div">
+<h1>Contact Us</h1>
+<form action="/" class="form" id="form">
+<div class="grid-item-1">
+<p>
+<label for="First-Name">First Name: </label><br>
+<input type="text" placeholder="First Name" id="First-Name" name="First-Name" required>
+</p>
+<span class="error-message"></span>
+
+</div>
+
+<div class="grid-item-2">
+<p>
+<label for="Last-Name">Last Name: </label><br>
+<input type="text" placeholder="Last Name" id="Last-Name" name="Last-Name" required>
+</p>
+<span class="error-message"></span>
+
+</div>
+
+<div class="grid-item-3">
+<p>
+<label for="Email">Email: </label><br>
+<input type="email" placeholder="Email" id="Email" name="Email" required>
+</p>
+<span class="error-message"></span>
+
+</div>
+
+<div class="grid-item-4">
+<div class="options">
+<p>
+<input type="radio" id="General-Enquiry" name="option" required>
+<label for="General-Enquiry">General Enquiry</label><br>
+</p>
+</div>
+
+<div class="options">
+<p>
+<input type="radio" id="Support-Request" name="option">
+<label for="Support-Request">Support Request</label><br>
+</p>
+</div>
+</div>
+
+<div class="grid-item-5">
+<p>
+<label for="textSupport">Message: </label><br>
+<textarea name="textSupport" id="textSupport" required></textarea>
+</p>
+<span class="error-message"></span>
+
+</div>
+
+<div class="grid-item-6">
+<p>
+<input type="checkbox" id="checked" required>
+<label for="checked">I consent to being contacted by the team.</label>
+</p>
+</div>
+
+<div class="grid-item-7">
+<span>
+<button type="submit" class="js-submit-button">Submit</button>
+</span>
+</div>
+
+</form>
+</div>
+</div>
+
+</body>
+</html>
